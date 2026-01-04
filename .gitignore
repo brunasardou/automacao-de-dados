@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Relatórios e Prints (Opcional: você pode querer subir um exemplo apenas)
+relatorio_*.html
+assets/*.png
+
+# Ambiente e Senhas
+.env
+config.py

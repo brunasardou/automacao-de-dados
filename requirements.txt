@@ -1,0 +1,7 @@
+selenium
+pandas
+mysql-connector-python
+sqlalchemy
+pytest
+pytest-xdist
+pytest-html
